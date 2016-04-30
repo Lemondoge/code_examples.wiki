@@ -1,1 +1,1 @@
-<blockquote>It is easy for you to learn how to program; it just takes practice.</blockquote>
+<blockquote>It is easy for you to learn how to program; it just takes practice.<br />Take your time to learn; do not rush.</blockquote>
