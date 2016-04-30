@@ -1,4 +1,4 @@
-# Some subfolders are used to group files with similar file formats (e.g., the “[[tree/master/sass|sass]]” subfolder is used to group <code>.sass</code> and <code>.scss</code> files).
+# Some subfolders are used to group files with similar file formats (e.g., the “[https://github.com/Lemondoge/code_examples/tree/master/sass sass]” subfolder is used to group <code>.sass</code> and <code>.scss</code> files).
 # There '''''is not''''' a subfolder for every file format used.
 ----
 <br /><br />
