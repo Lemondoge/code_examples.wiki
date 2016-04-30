@@ -1,0 +1,7 @@
+<blockquote>''"They are about to give you magical programming powers."''</blockquote>
+----
+Pretty true.
+
+The files in this repository are created for the main purpose of this repository itself: to help people learn how to program.
+
+Feel free to take a look at the files in this repository, and have fun learning how to program!
