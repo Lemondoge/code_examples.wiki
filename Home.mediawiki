@@ -1,0 +1,3 @@
+= Welcome to the code_examples wiki! =
+
+The "code_examples" repository is for giving people examples of code (e.g., the [https://en.wikipedia.org/wiki/Cascading_Style_Sheets CSS] <code>:not()</code> pseudo-class) so that they can learn how to program.
